@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Bharat Virasat — India's Living Heritage</title>
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#/" class="brand">
+        <span class="brand-mark">भा</span>
+        <span class="brand-text">
+          <strong>Bharat Virasat</strong>
+          <small>भारत विरासत — India's Living Heritage</small>
+        </span>
+      </a>
+      <nav class="main-nav" id="mainNav">
+        <a href="#/explore">Explore</a>
+        <a href="#/quiz">Quiz</a>
+        <a href="#/leaderboard">Leaderboard</a>
+        <a href="#/favorites" data-auth-only>Favorites</a>
+        <a href="#/admin" data-admin-only>Admin</a>
+      </nav>
+      <div class="auth-area" id="authArea"></div>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </header>
+
+  <main id="app"></main>
+
+  <footer class="site-footer">
+    <div class="thread-divider" aria-hidden="true"></div>
+    <p>Bharat Virasat &mdash; a student project documenting India's cultural heritage. Built with Node.js, Express &amp; SQLite.</p>
+  </footer>
+
+  <template id="tpl-heritage-card">
+    <article class="item-card">
+      <div class="item-emoji"></div>
+      <div class="item-body">
+        <div class="item-tags">
+          <span class="tag tag-category"></span>
+          <span class="tag tag-state"></span>
+        </div>
+        <h3 class="item-title"></h3>
+        <p class="item-period"></p>
+        <p class="item-summary"></p>
+        <p class="item-details"></p>
+        <div class="item-actions">
+          <button class="fav-btn" type="button">♡ Save</button>
+          <div class="admin-actions" data-admin-only></div>
+        </div>
+      </div>
+    </article>
+  </template>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
